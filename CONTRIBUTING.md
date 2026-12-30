@@ -21,7 +21,7 @@ avoid committing secrets.
    E.g.
 
    ```shell
-   pip install -r requirements-dev.txt
+   pipx install pre-commit
    pre-commit install --hook-type commit-msg --hook-type pre-commit
    ```
 
